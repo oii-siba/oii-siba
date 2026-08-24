@@ -1,16 +1,48 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Sibsankar Maity</h1>
 
-<!--
-**oii-siba/oii-siba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">🚀 AI | Full Stack | Robotics Developer</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  B.Tech CSE @ Adamas University (2029)
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- 🎓 B.Tech CSE Student (Adamas University)
+- 🤖 Founder of TitanX Robotics
+- 🌱 Learning AI, Flutter & Full Stack Development
+- 💡 Love ESP32, Arduino & IoT Projects
+
+---
+
+## 🚀 Tech Stack
+
+💻 C | C++ | Python | Java
+
+🌐 HTML | CSS | JavaScript | React
+
+📱 Flutter | Firebase
+
+🤖 Arduino | ESP32 | IoT
+
+---
+
+## 📊 GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=oii-siba&show_icons=true&theme=tokyonight)
+
+![Streak](https://streak-stats.demolab.com?user=oii-siba&theme=tokyonight)
+
+---
+
+## 🌐 Connect With Me
+
+- 💼 LinkedIn: linkedin.com/in/sib-sankar-maity-7343a937a
+- 💻 GitHub: github.com/oii-siba
+- 📧 Email: maitysibsankar56@gmail.com
+
+---
+
+⭐ TitanX Robotics | Keep Building 🚀
