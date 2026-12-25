@@ -1,93 +1,109 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7C3AED,100:F4511E&height=200&section=header&text=Sibsankar%20Maity&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Building%20Ideas%20Into%20Reality&descSize=16&descAlignY=58" width="100%" />
-</div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=F4511E&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Sibsankar+Maity+%F0%9F%91%8B;Full+Stack+Developer+in+Progress;Learning+%7C+Building+%7C+Improving;Turning+Ideas+Into+Real+Projects" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,50:7C3AED,100:F4511E&text=Sibsankar%20Maity&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Dreamer%20%7C%20Creator&descAlignY=58&animation=fadeIn" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Sibsankar+Maity+%F0%9F%91%8B;Building+Ideas+Into+Reality+%F0%9F%9A%80;Learning+Something+New+Every+Day;Code.+Create.+Repeat." />
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=oii-siba&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge" />
+
 </div>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🚀 Passionate about building useful and creative web applications
-- 🌱 Currently learning **Full Stack Development**
-- 💡 Interested in Web Development, Software Engineering & Problem Solving
-- 🛠️ Love turning ideas into real-world projects
-- 🎯 Focused on improving my coding skills through practical development
+```yaml
+Name: Sibsankar Maity
+Role: Developer
+Currently: Learning Full Stack Development
+Interests:
+  - Web Development
+  - Software Engineering
+  - Creative Projects
+  - Problem Solving
+Goal: Turning Ideas Into Reality
+```
+
+- 🚀 Passionate about building creative web applications.
+- 🌱 Exploring Full Stack Development.
+- 💡 Love experimenting with new technologies.
+- 🎯 Always learning and improving.
+- ⚡ Believe in learning by building.
 
 ---
 
 ## ⚡ Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,nodejs,express,firebase,mongodb,c,git,github,vscode&theme=dark" alt="Tech Stack" />
+
+### Languages & Frontend
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite&theme=dark" />
+
+### Backend & Database
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,firebase,mongodb&theme=dark" />
+
+### Tools & Others
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,c&theme=dark" />
+
 </div>
 
 ---
 
 ## 🚀 Featured Projects
 
-<div align="center">
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### 🧠 CodeVision
 
-An interactive coding education platform designed to make programming easier to understand through code visualization, execution tracing, and step-by-step explanations.
+An interactive coding education platform that makes programming easier through code visualization, execution tracing, and step-by-step explanations.
 
-<a href="https://github.com/oii-siba/CodeVision">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=oii-siba&repo=CodeVision&theme=tokyonight&hide_border=true" alt="CodeVision repository card" />
-</a>
+**Focus:** Code Visualization · Learning · Programming
 
-</td>
-<td width="50%" valign="top">
+[![Explore CodeVision](https://img.shields.io/badge/EXPLORE-CODEVISION-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oii-siba/CodeVision)
+
+---
 
 ### 📦 Compressor
 
 A web-based file compression and conversion application with a clean interface for processing and managing files.
 
-<a href="https://github.com/oii-siba/Compressor">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=oii-siba&repo=Compressor&theme=tokyonight&hide_border=true" alt="Compressor repository card" />
-</a>
+**Focus:** File Compression · Conversion · Web Application
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+[![Explore Compressor](https://img.shields.io/badge/EXPLORE-COMPRESSOR-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oii-siba/Compressor)
+
+---
 
 ### 🤖 Zoya
 
 A personal assistant project focused on creating a helpful and interactive digital experience.
 
-<a href="https://github.com/oii-siba/Zoya">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=oii-siba&repo=Zoya&theme=tokyonight&hide_border=true" alt="Zoya repository card" />
-</a>
+**Focus:** Personal Assistant · Interactive Experience
 
-</td>
-<td width="50%" valign="top">
+[![Explore Zoya](https://img.shields.io/badge/EXPLORE-ZOYA-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oii-siba/Zoya)
+
+---
 
 ### 🎧 Listen Together
 
 A music listening project exploring a shared listening experience for users.
 
-<a href="https://github.com/oii-siba/ListenTogether">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=oii-siba&repo=ListenTogether&theme=tokyonight&hide_border=true" alt="Listen Together repository card" />
-</a>
+**Focus:** Music · Social Experience · Real-time Listening
 
-</td>
-</tr>
-</table>
-</div>
+[![Explore Listen Together](https://img.shields.io/badge/EXPLORE-LISTEN_TOGETHER-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oii-siba/ListenTogether)
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=oii-siba&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oii-siba&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=oii-siba&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oii-siba&layout=compact&theme=tokyonight&hide_border=true" />
+
 </div>
 
 ---
@@ -95,15 +111,19 @@ A music listening project exploring a shared listening experience for users.
 ## 🔥 GitHub Streak
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=oii-siba&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://streak-stats.demolab.com?user=oii-siba&theme=tokyonight&hide_border=true" width="90%" />
+
 </div>
 
 ---
 
-## 🗓️ Contribution Calendar
+## 🗓️ Contribution Graph
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/7C3AED/oii-siba" width="100%" alt="GitHub contribution calendar" />
+
+<img src="https://ghchart.rshah.org/7C3AED/oii-siba" width="100%" />
+
 </div>
 
 ---
@@ -111,18 +131,25 @@ A music listening project exploring a shared listening experience for users.
 ## 🌐 Connect With Me
 
 <div align="center">
-  <a href="https://github.com/oii-siba">
-    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://github.com/oii-siba?tab=repositories">
-    <img src="https://img.shields.io/badge/My_Projects-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="My Projects" />
-  </a>
+
+<a href="https://github.com/oii-siba">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://github.com/oii-siba?tab=repositories">
+<img src="https://img.shields.io/badge/Repositories-7C3AED?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
 </div>
+
+---
 
 <div align="center">
 
-### ✨ Keep Learning. Keep Building. Keep Growing. ✨
+### 💜 Thanks for Visiting!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F4511E,50:7C3AED,100:0F172A&height=100&section=footer" width="100%" />
+*Building today. Improving tomorrow.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7C3AED,100:F4511E&height=110&section=footer" width="100%" />
 
 </div>
